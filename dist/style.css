@@ -47,8 +47,5 @@ main {
 }
 
 #sketch-container {
-	width: min(60ch, 100%);
-	max-height: 100%;
-	outline: solid 1px #dadada;
-	margin-bottom: 5vh;
+	width: min(80ch, 100%);
 }
