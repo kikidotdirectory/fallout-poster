@@ -243,8 +243,8 @@ const sketch = (p: P5) => {
 	}
 
 	p.preload = () => {
-		titleImage = p.loadImage("/assets/title.png");
-		subTitleImage = p.loadImage("/assets/subTitle.png");
+		titleImage = p.loadImage("assets/title.png");
+		subTitleImage = p.loadImage("assets/subTitle.png");
 	};
 
 	p.setup = () => {
