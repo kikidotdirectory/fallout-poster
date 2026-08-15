@@ -276,7 +276,7 @@ const sketch = (p: P5) => {
 		canvas.shapes = canvas.shapes.filter((shape) => !shape.isDead);
 
 		// safeguard memory leak
-		if (canvas.shapes.length > 60) {
+		if (canvas.shapes.length > 120) {
 			console.log(`${canvas.shapes.length} is too many shapes, clearing them all.`);
 			canvas.shapes.length = 0;
 		}
